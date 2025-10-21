@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <base target="_top">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Región Sur–Sureste: Chiapas, Tabasco y Campeche | Calidad del Agua</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="docs/images/favicon.ico" />
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <script src="https://unpkg.com/georaster@latest/dist/georaster.min.js"></script>
+    <script src="https://unpkg.com/georaster-layer-for-leaflet@latest/dist/georaster-layer-for-leaflet.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="map-hero-section">
+        <h1 id="map-main-title">Región Sur–Sureste: Índice de Calidad del Agua (ÍCA)</h1> 
+        <div id='map'></div>
+    </div>
+
+    <div id="info-section">
+        <div class="info-card">
+            <div class="header">
+                <span class="logo">ÍCA</span>
+                <span class="slogan">Índice de <br> Calidad de <br> Agua</span>
+            </div>
+            <h2>Región Sur–Sureste: Chiapas, Tabasco y Campeche</h2>
+            <p>
+                Este mapa muestra la distribución espacial del Índice de Calidad del Agua (ÍCA) a través de un GeoTIFF ráster. Los valores de calidad se representan con una escala de semáforo:
+            </p>
+            <ul>
+                🔴 1 (Rojo): Mala Calidad del Agua <br>
+                🟡 2 (Amarillo): Calidad del Agua Regular <br>
+                🟢 3 (Verde): Buena Calidad del Agua
+            </ul>
+        </div>
+        
+    </div>
+
+    <script type="text/javascript" src="main.js"></script>
+
+</body>
+</html>
